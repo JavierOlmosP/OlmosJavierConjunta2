@@ -1,0 +1,155 @@
+:root{
+    --principal: #540032;
+    --secundario: #cc64ad;
+    --terciario: #956686;
+    --blanco: #ffffff;
+    --fondo: #e7dada;
+    --input: #bbb;
+    --rojo: #b3261e;
+    --tinta: #1d2420;
+    --ok: #1b5e20;
+    --error: #b71c1c;
+    --sombra: 0 1px 4px rgba(0, 0, 0, 0.15);
+    --radio: 10px;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  background-color: var(--fondo);
+  color: var(--tinta);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.controles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: var(--radio);
+    background-color: var(--principal);
+    color: var(--blanco);
+}
+
+button:hover{
+    background-color: var(--secundario);
+}
+
+button.secundario{
+    background-color: var(--terciario);
+}
+
+input {
+    padding: 16px;
+    border: 1px solid var(--input);
+    border-radius: var(--radio);
+}
+
+#estado{
+    padding: 16px;
+    border: 1px solid var(--input);
+    border-radius: var(--radio);
+}
+
+#mensaje{
+    font-weight: bold;
+}
+
+#mensaje.ok{
+    color: var(--ok);
+}
+
+#mensaje.error{
+    color: var(--error);
+}
+
+#vuelos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+#vuelos article{
+    background-color: var(--blanco);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: var(--sombra);
+}
+
+#vuelos article h2{
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.panel{
+    background-color: var(--blanco);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: var(--sombra);
+    margin-bottom: 20px;
+}
+
+.panel h2{
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+#formulario{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+label{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.acciones{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    grid-column: 1 / -1;
+}
+
+input.invalido{
+    border-color: var(--error);
+    background-color: var(--blanco);
+}
+
+button[hidden]{
+    display: none;
+}
+
+button.peligro{
+    background-color: var(--error);
+}
+
+#vuelos article .botones{
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
